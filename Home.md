@@ -30,6 +30,6 @@ Also the pages / modules you want to use in your application are inside this fil
 After setting up this files, use the "sync-Files" and the "build-Pages" npm functions. If you are using Visual Code as editor, you can start these scripts in the section "NPM SCRIPTS". These script can be started again, if you changed some modules and you need an update.
 
 
-Next check the [prerequisites](prerequisites.md) for your coding.
+Next check the ([Assumptions and prerequisites](https://github.com/LSC-Labs/ESP-ProjectTemplate/wiki/Assumptions-and-prerequisites)) for your coding.
 
 
