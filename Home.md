@@ -12,6 +12,10 @@ What you have to do to get a smart device with a Web GUI:
 - select the modules you want to use in your application
 - compile and test
 
+## Sample Page
+WiFi Page of a sample application:
+
+![WiFi Settings](pics/WiFi-Screen.png)
 
 ## Quick start...
 To ease the startup, after cloning this template, you can use the script "initialize".
