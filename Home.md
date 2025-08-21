@@ -22,14 +22,15 @@ To ease the startup, after cloning this template, you can use the script "initia
 This script will register the submodules(with the PLibEspV1 application framework) that are used.
 Second it checks out all necessary modules, like gulp for the current development process.
 
-Next edit the src/web/settings.js file.
-- Insert your program name, version number and the web pages you want to use in your device. This file is for the usage in the Web GUI.
-- Also edit the data/prog_version.json file and insert the progname and the version inside - this file is used for the info in the cpp part - in the device.
+Next check the file pages.json. This file contains a list of files, that you want to use in your application (sync / build files). Per default there are:
+### Sync section (pages.json)
+> The files that get to be synced into your project.
+- The stylesheets from the runtime will be updated in your folders (src/web/css)
+- Javascript files
+- Source files (and includes).
+### Build pages section (pages.json)
+> The pages / modules you want to use in your application are inside this file, like WiFi or Device Management like OTA functioniality.
 
-Next check the file pages.json. This file contains a list of files, that you want to use in your application (sync.files).
-- The stylesheets from the runtime will be updated in your folders (src/web/css), also as the needed javascript files.
-
-Also the pages / modules you want to use in your application are inside this file, like WiFi or Device Management like OTA functioniality.
 
 After setting up this files, use the "sync-Files" and the "build-Pages" npm functions. If you are using Visual Code as editor, you can start these scripts in the section "NPM SCRIPTS". These script can be started again, if you changed some modules and you need an update.
 
