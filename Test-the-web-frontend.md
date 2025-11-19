@@ -14,7 +14,7 @@ Next prepare the data files used for testing in the project subdirectory `test`.
 
 The template offers you samples for these files and you can adapt your module section inside.
 
-### Run a test
+### Run
 The main entry point of the frontend is "src/web/index.html".
 You have to ensure, that all components are on the right place.
 
