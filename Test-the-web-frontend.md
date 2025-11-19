@@ -1,13 +1,13 @@
-## Test (and develop) the Web Pages
+## Test the web frontend
 
-To test the Web frontend, with your pages included, the template offers you a 
-simple mechanism to simulate the communication between your device and the frontend with two mechanism.
+To test the web frontend, with your pages included, the template offers you a 
+simple mechanism to simulate the communication between your device and the frontend.
 
 - A simple live server, that simulates the html communication.
 - A service that simulates the websocket communication.
 
 ### Prepare
-- If you are using Visual Code, you can install the extension "Live Server" to enable the web html communication - this is the recommendation. Otherwise use a small webserver as an external app.
+- If you are using Visual Code, you can install the extension "_Live Server_" to enable the web html communication - this is the recommendation. Otherwise use a small web server as an external app.
 - In the project subdirectory `tools/wsemulator` run the command `npm install` to install all necessary components for the nodeJS socket emulator. If you are using the Visual Code environment, you can run the `install` NPM script from the Explorer menu.
 
 Next prepare the data files used for testing in the project subdirectory `test`. As the runtime has 2 main interfaces, "Status" and "Config", the exchange of data consists of these two streams in json format. Prepare this 2 files, "status.json" and "config.json" in this directory to fit your needs.
@@ -21,10 +21,10 @@ You have to ensure, that all components are on the right place.
 - Run the project script "build-Pages" to ensure all of your changes are compiled into the "_pages.html" and "js/_pages.js" files.
 - Ensure the testfiles are up to date and in place => test folder.
 - Start the websocket service with the "run" script of "/tools/wsemulator"
-- Start the "index.html" from the folder "src/web" with the "Live Server" by going live or with your prefered (and installed) webserver.
+- Start the "index.html" from the folder "src/web" with the "_Live Server_" by going live or with your preferred (and installed) web server.
 
-If your webserver, like "Live Server" supports the detection of changes, you will see changes immediatly in the web frontend, otherwise you have to refresh the browser page.
+If your web server, like "_Live Server_" supports the detection of changes, you will see changes immediately in the web frontend, otherwise you have to refresh the browser page.
 
-To signin with the wsemulator running, you have to use the password "EMU".
+To sign in with the _wsemulator_ running, you have to use the password "EMU".
 
-Everytime a change comes in place, the page will be loaded again and the credentials are dropped, so you have to repeat the signin again.
+When a change comes in place, the page will be loaded again and the credentials are dropped, so you have to repeat the sign in again.
