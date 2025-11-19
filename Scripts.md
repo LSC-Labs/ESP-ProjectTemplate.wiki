@@ -2,13 +2,15 @@
 
 ### sync-Files
 Synchronizes the files between the runtime and your project. It creates default files,
-like index.html so you can use and change for your own usage and keep some files in
-sync, so if a new runtime comes in place, you will get the newest version.
+like index.html.
 
-The job is using the section "sync.pages" of pages.json file, located in the root of yourj project. Default sync is:
-- The runtime.js, runtime.css which are always synced from the runtime library with the ">" command. To signal, that you should not touch these files, they will be stored with the
-prefix "_" in the filename (i.E. "_runtime.j").
-- settings.js, and WebRoutes.cpp/h are files, that will be synced only, if they don't exist with the command "=".
+You can use and change files only copied like index.html for your own usage and keep some files in
+sync with the library, so if a new runtime comes in place, you will participate from the update.
+
+The job is using the section "sync.pages" of `pages.json` file, located in the root of your project. Default sync are:
+- "_runtime.js_" and "_runtime.css_" which are always synced from the runtime library with the ">" command. To signal, that you should not touch these files, they will be stored with the
+prefix "_" in the filename (i.E. "_runtime.js").
+- "_settings.js_" and "_WebRoutes.cpp/h_" are files, that will be synced only, if they don't exist by the command "=".
 
 Define files to be synced with:
 
@@ -19,9 +21,9 @@ The source will be searched in your project structure first, afterwards in the r
 |command|meaning|
 | -- |-- |
 | >  | The source will be copied in any case.
-| = | The source will be copied if the target does not exist.
+| =  | The source will be copied if the target does not exist.
 | <> | Sync the files, rhe newest version form source or target will overwrite the counterpart
-| < | The target will replace the source.
+| <  | The target will replace the source.
 
 
 ### build-Pages
