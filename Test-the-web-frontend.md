@@ -28,3 +28,19 @@ If your web server, like "_Live Server_" supports the detection of changes, you 
 To sign in with the _wsemulator_ running, you have to use the password "EMU".
 
 When a change comes in place, the page will be loaded again and the credentials are dropped, so you have to repeat the sign in again.
+
+## Configuration files
+The test files, config.json and status.json, used to simulate the config and the status are stored in the `_test_` directory of the project.
+
+### config.json
+The file will not be changed while running the device simulation. If you change and save the configuration during the test, the settings
+will be cached, but not written back to the file (!).
+
+As the data is cached, it will be used again as long as the web socket service is up and running.
+If you want to "reset" your settings to test file content, you have to stop and start the web socket service again.
+
+### status.json
+This file will always be read from the file system when status is requested from the web frontend.
+
+If you wan't to simulate status changes in the web frontend, you have to change the status.json test file during web socket simulation phase.
+This will enable to simulate changing status - values.
