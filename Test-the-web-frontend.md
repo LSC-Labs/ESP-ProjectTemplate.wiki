@@ -43,4 +43,4 @@ If you want to "reset" your settings to test file content, you have to stop and 
 This file will always be read from the file system when status is requested from the web frontend.
 
 If you wan't to simulate status changes in the web frontend, you have to change the status.json test file during web socket simulation phase.
-This will enable to simulate changing status - values.
+
