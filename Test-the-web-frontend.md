@@ -10,7 +10,8 @@ simple mechanism to simulate the communication between your device and the front
 - If you are using Visual Code, you can install the extension "_Live Server_" to enable the web html communication - this is the recommendation. Otherwise use a small web server as an external app.
 - In the project subdirectory `tools/wsemulator` run the command `npm install` to install all necessary components for the nodeJS socket emulator. If you are using the Visual Code environment, you can run the `install` NPM script from the Explorer menu.
 
-Next prepare the data files used for testing in the project subdirectory `test`. As the runtime has 2 main interfaces, "Status" and "Config", the exchange of data consists of these two streams in json format. Prepare this 2 files, "status.json" and "config.json" in this directory to fit your needs.
+Next prepare the data files used for testing. As the runtime has 2 main interfaces, "Status" and "Config", the exchange of data consists of these two streams in json format. Prepare this 2 files, "src/web/apiV1/status" and "test/config.json" in this directories to fit your needs.
+As the interface for the status updates has changed from socket to REST interface, it is necessary to have the status json data in the subdirectory "_apiV1_", relativ to the index.html.
 
 The template offers you samples for these files and you can adapt your module section inside.
 
