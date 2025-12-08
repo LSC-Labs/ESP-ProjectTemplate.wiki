@@ -1,6 +1,6 @@
 # ESP-Project Template
 
-Objective of this template is to ease the development of smart device applications, running on small devices like the Esspriff family. In most samples you write a sketch to build a funktionality on this devices and you find out, that it is very easy to implement this functions. Next you try to get this device up and running, then you find out, that you need a lot of modules, like a WiFi connection, an message broker or a possibility to udpate this devices.
+Objective of this template is to ease the development of smart device applications, running on small devices like the Esp* family. In most samples you write a sketch to build a funktionality on this devices and you find out, that it is very easy to implement this functions. Next you try to get this device up and running, then you find out, that you need a lot of modules, like a WiFi connection, an message broker or a possibility to udpate this devices.
 In principle, these functions are also easy to implement and very time consumint, cause you have to implement and learn a lot of things.
 
 This is, where this template comes in place. The template is using the ESP-Runtime PLibESPV1 which offers a application functionality and organize the development in "modules", so you can use the existing modules and plug in your own modules or replace existing one.
